@@ -1,0 +1,82 @@
+Category,Item_Name,Ingredients,Calories_kcal,Protein_g,Carbs_g,Fat_g,Price_INR,Pinterest_Image_URL
+Veg,Paneer Butter Masala,"Paneer,tomato,butter,cream,spices",550,22,38,30,289,./images/paneer-butter-masala.jpg
+Veg,Palak Paneer,"Spinach,paneer,garlic,spices",470,20,30,28,299,./images/palak-paneer.jpg
+Veg,Shahi Paneer,"Paneer,cashew,cream,spices",610,21,34,38,329,./images/shahi-paneer.jpg
+Veg,Paneer Tikka,"Paneer,yogurt,spices",420,25,15,24,329,./images/paneer-tikka.jpg
+Veg,Matar Paneer,"Paneer,peas,tomato",460,19,32,26,279,./images/matar-paneer.jpg
+Veg,Veg Biryani,"Rice,vegetables,spices",460,8,82,10,269,./images/veg-biryani.jpg
+Veg,Jeera Rice,"Rice,cumin,ghee",330,6,68,8,129,./images/jeera-rice.jpg
+Veg,Rajma Chawal,"Rajma,rice,spices",360,15,45,10,199,./images/rajma-chawal.jpg
+Veg,Chole Bhature,"Chickpeas,flour,spices",500,15,55,22,249,./images/chole-bhature.jpg
+Veg,Masala Dosa,"Rice batter,potato,ghee",410,7,75,8,149,./images/masala-dosa.jpg
+Veg,Plain Dosa,"Rice batter",350,6,72,6,129,./images/plain-dosa.jpg
+Veg,Idli Sambar,"Rice,lentils,sambar",320,10,60,4,129,./images/idli-sambar.jpg
+Veg,Uttapam,"Rice batter,vegetables",380,8,70,7,159,./images/uttapam.jpg
+Veg,Aloo Paratha,"Wheat,potato,spices",350,7,49,14,129,./images/aloo-paratha.jpg
+Veg,Paneer Paratha,"Wheat,paneer,spices",420,18,45,16,169,./images/paneer-paratha.jpg
+Veg,Curd Rice,"Rice,curd,seasoning",280,8,42,9,99,./images/curd-rice.jpg
+Veg,Lemon Rice,"Rice,lemon,peanuts",310,6,50,9,119,./images/lemon-rice.jpg
+Veg,Vegetable Pulao,"Rice,vegetables",420,8,70,10,219,./images/vegetable-pulao.jpg
+Veg,Malai Kofta,"Paneer,vegetables,cream",580,14,40,36,319,./images/malai-kofta.jpg
+Veg,Kadai Paneer,"Paneer,capsicum,onion",490,23,28,30,299,./images/kadai-paneer.jpg
+Veg,Vegetable Korma,"Vegetables,cashew,cream",380,9,42,22,249,./images/vegetable-korma.jpg
+Veg,Stuffed Capsicum,"Capsicum,potato,spices",330,7,48,11,219,./images/stuffed-capsicum.jpg
+Veg,Paneer Bhurji,"Paneer,onion,tomato",380,18,20,22,219,./images/paneer-bhurji.jpg
+Veg,Veg Fried Rice,"Rice,vegetables,soy",350,9,60,10,199,./images/veg-fried-rice.jpg
+Veg,Vegetable Momos,"Flour,vegetables",240,7,38,6,129,./images/vegetable-momos.jpg
+Veg,Spring Roll Veg,"Cabbage,carrot,wrapper",290,5,35,12,129,./images/spring-roll-veg.jpg
+Veg,Vegetable Sandwich,"Bread,vegetables",260,7,36,8,129,./images/vegetable-sandwich.jpg
+Veg,Grilled Veg Wrap,"Tortilla,vegetables,sauce",380,9,50,14,199,./images/grilled-veg-wrap.jpg      
+
+NonVeg,Butter Chicken,"Chicken,tomato,butter,cream",560,35,22,34,319,./images/butter-chicken.jpg
+NonVeg,Chicken Biryani,"Chicken,rice,spices",680,45,78,24,339,./images/chicken-biryani.jpg
+NonVeg,Mutton Biryani,"Mutton,rice,spices",710,41,70,30,389,./images/mutton-biryani.jpg
+NonVeg,Tandoori Chicken,"Chicken,yogurt,spices",480,40,6,30,359,./images/tandoori-chicken.jpg
+NonVeg,Chicken Tikka,"Chicken,yogurt,spices",430,38,6,26,319,./images/chicken-tikka.jpg
+NonVeg,Chicken 65,"Chicken,spices,oil",420,28,8,22,279,./images/chicken-65.jpg
+NonVeg,Chicken Korma,"Chicken,cream,spices",460,32,12,28,299,./images/chicken-korma.jpg
+NonVeg,Chicken Curry,"Chicken,onion,tomato",390,30,10,18,249,./images/chicken-curry.jpg
+NonVeg,Mutton Rogan Josh,"Mutton,yogurt,spices",720,42,20,48,429,./images/mutton-rogan-josh.jpg
+NonVeg,Keema Pav,"Minced mutton,bread",410,28,30,18,249,./images/keema-pav.jpg
+NonVeg,Egg Curry,"Eggs,tomato,spices",300,18,8,20,189,./images/egg-curry.jpg
+NonVeg,Egg Bhurji,"Eggs,onion,spices",260,15,6,18,149,./images/egg-bhurji.jpg
+NonVeg,Fish Curry,"Fish,coconut,spices",380,28,10,18,269,./images/fish-curry.jpg
+NonVeg,Fish Fry,"Fish,batter,oil",460,30,8,28,289,./images/fish-fry.jpg
+NonVeg,Prawn Masala,"Prawns,onion,tomato",240,30,4,10,339,./images/prawn-masala.jpg
+NonVeg,Grilled Fish,"Fish,lemon,herbs",240,32,2,10,299,./images/grilled-fish.jpg
+NonVeg,Chicken Shawarma,"Chicken,wrap,sauce",450,28,40,20,269,./images/chicken-shawarma.jpg
+NonVeg,Chicken Fried Rice,"Rice,egg,chicken",420,20,62,12,229,./images/chicken-fried-rice.jpg
+NonVeg,Chicken Noodles,"Noodles,chicken,veg",420,18,60,14,229,https://www.pinterest.com/search/pins/?q=chicken%20noodles
+
+FastFood,Veg Burger,"Veg patty,bun,sauce",370,12,42,16,189,./images/veg-burger.jpg
+FastFood,Chicken Burger,"Chicken patty,bun",340,22,36,12,199,./images/chicken-burger.jpg
+FastFood,Cheese Burger,"Patty,cheese,bun",380,20,41,18,229,./images/cheese-burger.jpg
+FastFood,French Fries,"Potato,oil,salt",310,4,45,14,99,./images/french-fries.jpg
+FastFood,Cheese Fries,"Potato,cheese",420,8,48,20,149,./images/cheese-fries.jpg
+FastFood,Margherita Pizza,"Base,cheese,tomato",360,14,48,12,309,./images/margherita-pizza.jpg
+FastFood,Paneer Pizza,"Base,paneer,cheese",460,20,52,18,349,./images/paneer-pizza.jpg   
+FastFood,Pepperoni Pizza,"Base,cheese,pepperoni",580,26,60,26,379,./images/pepperoni-pizza.jpg
+FastFood,Chicken Popcorn,"Chicken,batter,oil",420,27,18,24,199,./images/chicken-popcorn.jpg
+FastFood,Hot Dog,"Sausage,bun",320,12,30,18,159,./images/hot-dog.jpg
+FastFood,Grilled Sandwich,"Bread,cheese,veg",280,10,36,10,139,./images/grilled-sandwich.jpg
+FastFood,Club Sandwich,"Bread,chicken,egg",400,22,42,16,229,./images/club-sandwich.jpg
+FastFood,Chicken Momos,"Chicken,dough",350,18,42,12,199,./images/chicken-momos.jpg
+FastFood,Tandoori Momos,"Momos,tandoori sauce",380,16,44,14,219,./images/tandoori-momos.jpg
+FastFood,Fried Chicken Bucket,"Chicken,batter,oil",760,42,20,50,489,./images/fried-chicken-bucket.jpg
+FastFood,Mac and Cheese,"Pasta,cheese",350,12,46,15,239,./images/mac-and-cheese.jpg
+FastFood,Corn Dog,"Corn batter,sausage",280,9,28,14,169,./images/corn-dog.jpg
+Drink,Mango Juice,"Mango,water",120,1,28,0,99,./images/mango-juice.jpg
+Drink,Orange Juice,"Orange,water",110,1,26,0,99,./images/orange-juice.jpg
+Drink,Apple Juice,"Apple,water",115,0,29,0,109,./images/apple-juice.jpg
+Drink,Pineapple Juice,"Pineapple,water",90,1,22,0,109,./images/pineapple-juice.jpg
+Drink,Watermelon Juice,"Watermelon,water",85,1,20,0,99,./images/watermelon-juice.jpg
+Drink,Cold Coffee,"Milk,coffee,sugar",160,4,28,4,129,./images/cold-coffee.jpg
+Drink,Hot Coffee,"Coffee,milk",80,3,10,3,79,./images/hot-coffee.jpg
+Drink,Sweet Lassi,"Yogurt,sugar",210,6,30,8,119,./images/sweet-lassi.jpg
+Drink,Salted Lassi,"Yogurt,salt",200,6,28,8,119,./images/salted-lassi.jpg
+Drink,Lemon Mojito,"Lemon,mint,soda",90,0,24,0,119,./images/lemon-mojito.jpg
+Drink,Green Tea,"Tea leaves,water",0,0,0,0,79,./images/green-tea.jpg
+Drink,Milkshake,"Milk,icecream,sugar",320,8,40,12,159,./images/milkshake.jpg
+Drink,Energy Drink,"Caffeine,sugar",210,0,52,0,149,./images/energy-drink.jpg
+Drink,Soda,"Carbonated water,sugar",180,0,45,0,99,./images/soda.jpg
+Drink,Kombucha,"Fermented tea",15,0,3,0,159,./images/kombucha.jpg

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Dining Assistant</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>
+                <span>GourmetAI</span>
+            </div>
+            <div class="header-controls">
+                <button id="view-cart-btn" class="icon-btn" aria-label="View Cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="badge" id="cart-count">0</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content Grid -->
+        <main class="main-grid">
+            <!-- Left: Chat Interface -->
+            <section class="chat-section">
+                <div class="chat-history" id="chat-history">
+                    <!-- Dynamic Chat Messages Go Here -->
+                </div>
+
+                <!-- Input Area -->
+                <div class="chat-input-area">
+                    <div class="quick-actions" id="quick-actions">
+                        <!-- Dynamic Buttons like "Explore Menu", "I'm Hungry" -->
+                    </div>
+                    <form id="chat-form" class="input-group">
+                        <input type="text" id="user-input" placeholder="Type your request... (e.g. 'Show spicy food')"
+                            autocomplete="off">
+                        <button type="submit" class="send-btn">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Right: Visual Display (Menu / Bill) -->
+            <section class="visual-section" id="visual-section">
+                <div class="visual-content" id="visual-content">
+                    <div class="placeholder-visual">
+                        <i class="fa-solid fa-robot fa-3x"></i>
+                        <h2>Your Dining Assistant</h2>
+                        <p>I'm here to help you choose the perfect meal.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Modal for details/bill -->
+        <dialog id="modal" class="app-modal">
+            <div class="modal-content">
+                <button class="close-modal" id="close-modal">&times;</button>
+                <div id="modal-body"></div>
+            </div>
+        </dialog>
+    </div>
+
+    <script src="menu.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
